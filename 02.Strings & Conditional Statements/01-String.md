@@ -107,3 +107,22 @@ decoded = encoded.decode("utf-8")
 
 print(decoded)  # Python
 ```
+
+## Additional string methods
+
+The source lesson also demonstrates these methods and checks:
+
+| Purpose | Methods |
+| --- | --- |
+| Case conversion | `casefold()`, `capitalize()`, `swapcase()` |
+| Padding | `center()`, `ljust()`, `rjust()`, `zfill()` |
+| Searching | `find()`, `rfind()`, `rindex()`, `count()` |
+| Splitting and joining | `split()`, `splitlines()`, `partition()`, `rpartition()`, `join()` |
+| Character checks | `isalpha()`, `isdigit()`, `isalnum()`, `isspace()`, `isprintable()` |
+| Numeric checks | `isnumeric()`, `isdecimal()`, `isascii()` |
+| Identifier and case checks | `isidentifier()`, `islower()`, `isupper()` |
+| Whitespace and text changes | `strip()`, `lstrip()`, `rstrip()`, `replace()` |
+| Prefix and suffix changes | `removeprefix()`, `removesuffix()` |
+| Formatting | `format()`, `format_map()` |
+
+These methods return new strings; they do not modify the original string.

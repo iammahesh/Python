@@ -65,3 +65,7 @@ with Path("user.json").open("r", encoding="utf-8") as file:
 ```
 
 Use `write_bytes()` and `read_bytes()` for binary data.
+
+The original lesson uses `tempfile.TemporaryDirectory()` so its examples do
+not leave files in the project. The temporary directory and its example files
+are removed automatically when the `with` block ends.

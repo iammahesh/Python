@@ -10,7 +10,7 @@ Operators perform calculations, comparisons, assignments, and logical tests.
 | Comparison | `==`, `!=`, `>`, `<`, `>=`, `<=` | Compare values |
 | Logical | `and`, `or`, `not` | Combine conditions |
 | Assignment | `=`, `+=`, `-=`, `*=`, `/=` | Assign or update values |
-| Bitwise | `&`, `|`, `^`, `~`, `<<`, `>>` | Operate on binary bits |
+| Bitwise | `&`, `\|`, `^`, `~`, `<<`, `>>` | Operate on binary bits |
 | Membership | `in`, `not in` | Test collection membership |
 | Identity | `is`, `is not` | Test object identity |
 
@@ -104,3 +104,6 @@ print(first is second)  # True: same object
 print(first is third)   # False: different objects
 print(first == third)   # True: equal values
 ```
+
+The complete bitwise group includes AND (`&`), OR (`|`), NOT (`~`), XOR (`^`),
+left shift (`<<`), and right shift (`>>`).
