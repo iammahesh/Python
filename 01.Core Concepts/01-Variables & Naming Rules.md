@@ -1,7 +1,13 @@
 # Variables and Naming Rules
 
+## Definitions
+
+A variable is a name that refers to a value. This lesson covers assignment, reassignment, unpacking, valid Python identifiers, case sensitivity, and naming conventions such as `snake_case`.
+
 A **variable** is a name that refers to a value stored by a program. Variables
 make it possible to reuse and change data while a program is running.
+
+
 
 ## Creating variables
 
@@ -172,3 +178,46 @@ print(score)  # 15
 
 Use names that explain what the value represents. Clear names make programs
 easier to read, debug, and maintain.
+
+## Definition and assignment syntax
+
+A variable is a **name bound to an object**, not a box that permanently owns a
+type. The basic syntax is:
+
+```python
+name = expression
+```
+
+Python evaluates the expression and binds its result to `name`. Assignment is
+not the same as comparison: `=` assigns, while `==` asks whether two values are
+equal.
+
+## Useful assignment patterns
+
+```python
+width = 8
+height = 5
+area = width * height
+
+first, second = "A", "B"
+first, second = second, first  # swap without a temporary variable
+```
+
+Use `del name` to remove a binding when it is no longer needed. Accessing it
+afterward raises `NameError`.
+
+## Common mistakes
+
+- Using `=` in a condition instead of `==` is invalid Python.
+- Names such as `list`, `str`, or `sum` hide useful built-in functions; choose a
+  different name unless shadowing is intentional.
+- `total = []` creates one list. Avoid `a = b = []` when independent lists are
+  intended; both names would refer to the same list.
+- Changing a variable's type is allowed, but doing so unexpectedly can make
+  code harder to follow.
+
+## Practice and summary
+
+Create `price`, `quantity`, and `total_price` variables for a small purchase,
+then update the quantity with `+=`. Variables are dynamically typed, but clear
+`snake_case` names and deliberate assignment make programs easier to maintain.

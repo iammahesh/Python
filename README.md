@@ -1,6 +1,17 @@
 # Python: Step-by-Step Guide
 
-This guide follows the folders in the repository and explains the ideas in order, with examples you can copy into a Python file or the interactive shell. The examples are small; the matching `.py` files contain more variations for practice.
+## Definitions at a glance
+
+- **Core concepts:** variables are names for values; data types describe values, and operators act on them.
+- **Strings and decisions:** strings represent text, while conditions choose which code runs.
+- **Collections:** lists, tuples, dictionaries, and sets store groups of values with different rules for order, change, uniqueness, and lookup.
+- **Loops and `range()`:** loops repeat work over items or while a condition holds; `range()` supplies integer sequences for counting.
+- **Functions and modules:** functions package reusable behavior; modules and packages organize code for reuse and import.
+- **Files:** file handling reads and writes data that should persist outside a running program.
+- **Object-oriented programming:** classes describe objects with attributes and methods; OOP topics include encapsulation, inheritance, polymorphism, and abstraction.
+- **Data structures and CRUD:** data structures organize values for useful operations; CRUD names the create, read, update, and delete actions used to manage student records.
+
+
 
 ## Learning path
 
@@ -627,3 +638,85 @@ python "10.CRUD/student_management_system.py"
 ```
 
 Some scripts prompt for input. The CRUD program runs an interactive menu; choose its exit option to finish.
+
+## Review checklist and practice
+
+Use this section as a short recap after working through the examples. Each
+topic below names the concept, the syntax or method worth remembering, and a
+small task that checks understanding.
+
+### Core syntax
+
+**Definition:** names refer to values, and each value has a runtime type.
+Remember assignment with `=`, comparison with `==`, conversion with
+`int()`/`float()`/`str()`, and input through `input()`. Common mistakes are
+using `is` for ordinary value comparison, forgetting that input is text, and
+assuming uppercase constants cannot be reassigned. Practice by reading two
+numbers and printing their sum, quotient, and remainder while handling invalid
+input.
+
+### Strings and conditions
+
+**Definition:** a string is an immutable sequence; a conditional selects a
+branch. Use indexing and slices, methods such as `strip()`, `lower()`,
+`replace()`, and `split()`, plus `if`/`elif`/`else`. Avoid expecting a
+string method to mutate the original or writing deeply nested conditions.
+Practice by normalizing a user-entered name and assigning a grade from a
+numeric score.
+
+### Collections
+
+**Definition:** lists are ordered and mutable, tuples are ordered and fixed,
+dictionaries map unique keys to values, and sets store unique hashable values.
+Key methods include `append()`/`pop()`, `get()`/`items()`, and set operations
+`|`, `&`, and `-`. Common mistakes include indexing a set, using an empty
+dictionary when an empty set was intended, and changing a list while
+iterating over it. Practice by counting repeated words with a dictionary and
+listing unique words with a set.
+
+### Loops and comprehensions
+
+**Definition:** a loop repeats work over an iterable or while a condition is
+true. Use `range(start, stop, step)`, `enumerate()`, `zip()`, `break`, and
+`continue` deliberately. A common mistake is an unchanging `while` condition,
+which creates an infinite loop. Practice by finding the first passing score
+and using loop `else` to report when none passes; then rewrite a simple
+transformation as a comprehension.
+
+### Functions and modules
+
+**Definition:** a function packages reusable behavior and returns a result.
+Use parameters, defaults, `*args`, `**kwargs`, and explicit `return` values;
+remember the LEGB scope rule. Avoid mutable default arguments, accidental
+global state, and recursion without a base case. A module is an importable
+Python file, and `if __name__ == "__main__":` protects script-only startup
+code. Practice by moving a calculation into a module and importing it from a
+second file.
+
+### Files
+
+**Definition:** file handling persists data outside the running process. Use a
+`with` block, explicit encoding, and modes such as `"r"`, `"w"`, and `"a"`;
+`pathlib.Path` provides useful path methods. The key mistake is using `"w"`
+when append or a deliberate replacement was intended. Catch expected
+`FileNotFoundError` and validate JSON structure after loading. Practice by
+writing a list of names to JSON, reading it back, and handling a missing file.
+
+### OOP
+
+**Definition:** a class groups state and behavior; an instance is one object
+created from that class. Use `__init__()`, `self`, properties, class/static
+methods, inheritance with `super()`, and abstract interfaces as appropriate.
+Common mistakes are shared mutable class attributes, overusing inheritance,
+and treating name mangling as security. Practice by building a validated
+`Book` class and a polymorphic formatter for two book types.
+
+### Data structures and CRUD
+
+**Definition:** CRUD is Create, Read, Update, Delete. A nested dictionary is
+useful for records keyed by ID; use membership checks before direct indexing,
+validate scores before storing them, and guard empty lists before averages,
+`min()`, or `max()`. The current project is in-memory, so it does not persist
+data after exit. Practice by adding an “add score” operation and then compare
+the in-memory design with a JSON-backed version using the file-handling
+techniques above.

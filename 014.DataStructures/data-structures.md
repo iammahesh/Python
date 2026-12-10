@@ -1,8 +1,17 @@
 # Data Structures Overview
 
+## Definition
+
+A **data structure** organizes values so a program can store, retrieve, and
+update them. Python's built-in collections differ in order, mutability,
+uniqueness, and lookup behavior; choosing the matching structure makes code
+clearer and operations more predictable.
+
 This lesson demonstrates how Python collections can contain different kinds of
 values and summarizes the main operations on lists, sets, tuples, and
 dictionaries.
+
+
 
 ## Lists
 
@@ -82,3 +91,39 @@ print(descriptions["apple"])
 Sets and dictionaries both use curly braces, but sets contain values while
 dictionaries contain key-value pairs. Use `set()` for an empty set because `{}`
 creates an empty dictionary.
+
+## Choosing a collection
+
+Choose a list when order and duplicates matter, a tuple for a fixed ordered
+record, a set for unique membership, and a dictionary for lookup by key. These
+collections can be nested to model real data, such as a list of dictionaries
+representing rows:
+
+```python
+records = [
+    {"name": "Asha", "score": 91},
+    {"name": "Bo", "score": 84},
+]
+top_names = [record["name"] for record in records if record["score"] >= 90]
+print(top_names)
+```
+
+## Mutability and copying
+
+Lists, sets, and dictionaries are mutable; tuples are immutable as containers.
+Assignment creates an alias, so use `.copy()` for a shallow copy when changing
+the outer collection. Nested collections still require deliberate copying.
+
+## Common mistakes
+
+- Using a set when output order is important can make examples confusing.
+- Using a list for repeated key lookups is less expressive than a dictionary.
+- A dictionary key must be hashable; a list is valid as a value but not a key.
+- `list(set(values))` removes duplicates but does not guarantee original order.
+
+## Practice and summary
+
+Model a small library with a list of dictionaries, a set of unique categories,
+and a tuple for each book's `(title, year)`. Explain why each collection fits
+its role. Python collections differ mainly in ordering, mutability, uniqueness,
+and lookup style.
