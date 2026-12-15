@@ -17,6 +17,7 @@ string7 = string1[0:5]  # Slicing the string
 # String Methods
 string8 = string1.lower()  # Converting to lowercase
 string9 = string1.upper()  # Converting to uppercase
+string21 = string1.title()  # Converting to title case
 string10 = string1.replace("World", "Python")  # Replacing a substring
 string11 = string1.split(",")  # Splitting the string into a list
 string12 = string1.strip()  # Removing leading and trailing whitespace
@@ -28,7 +29,6 @@ string17 = string1.isalpha()  # Checking if the string contains only alphabetic 
 string18 = string1.isdigit()  # Checking if the string contains only digits
 string19 = string1.isalnum()  # Checking if the string contains only alphanumeric characters
 string20 = string1.isspace()  # Checking if the string contains only whitespace characters
-string21 = string1.title()  # Converting to title case
 string22 = string1.capitalize()  # Capitalizing the first character
 string23 = string1.swapcase()  # Swapping case of all characters
 string24 = string1.center(20)  # Centering the string with padding
