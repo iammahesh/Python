@@ -5,7 +5,7 @@ age = 30  # Integer
 is_student = True  # Boolean
 float_number = 3.14  # Float
 # Constants
-MAX_USERS = 100  # Constant (by convention, constants are written in uppercase) 
+MAX_USERS = 100  # Constant (by convention, constants are written in uppercase)
 # Complex Number
 complex_number = 2 + 3j  # Complex Number
 NoneType = None  # NoneType
