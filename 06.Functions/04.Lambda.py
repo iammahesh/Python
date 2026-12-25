@@ -1,6 +1,7 @@
 # Lambda Functions
 """
-A lambda is a small anonymous function written in one line.
+A lambda function is a small anonymous function created using the lambda keyword.
+and lambda function written in one line.
 
 Syntax:
     lambda parameters: expression
