@@ -2,6 +2,8 @@
 """
 A function is a reusable block of code that performs a specific task.
 
+Instead of writing the same code multiple times, we define a function once and call it whenever needed.
+
 Functions help make programs easier to read, test, and maintain.
 """
 
@@ -26,13 +28,14 @@ greet_person("Alice")
 # passed when the function is called.
 
 # Multiple positional parameters
-def add_numbers(first_number, second_number):
+def add_numbers(first_number, second_number): # first_number, second_number is a parameters
     return first_number + second_number
 
 
-result = add_numbers(10, 5)
+result = add_numbers(10, 5)  # "10" and "5" is an arguments
 print(result)
 # 15
+
 
 # Keyword arguments make calls more descriptive
 def introduce(name, age, city):
